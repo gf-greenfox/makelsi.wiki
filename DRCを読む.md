@@ -76,8 +76,11 @@ NACTとPACTは、チャネルストップ（CST）で囲まれている必要が
 * * *
 
 添付ファイル: 
-[[詳細](./DRCを読む_EXT/drc_sample1.png)]
-[[詳細](./DRCを読む_EXT/drc_sample2.png)]
+![drc_sample1.png](./DRCを読む_EXT/drc_sample1.png)
+![drc_sample2.png](./DRCを読む_EXT/drc_sample2.png)
 
+![test1a](./DRCを読む_EXT/drc_sample1.png)
+![test1b](DRCを読む_EXT/drc_sample1.png)
+[[./DRCを読む_EXT/drc_sample1.png]]
 * * *
 
