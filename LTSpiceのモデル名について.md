@@ -23,41 +23,33 @@
 
 ## 具体的な設定例 †
 
-![シミュレーション注意点1.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点1.jpg)
+[[LTSpiceのモデル名について_EXT/シミュレーション注意点1.jpg]]
 
-![シミュレーション注意点2.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点2.jpg)
+[[LTSpiceのモデル名について_EXT/シミュレーション注意点2.jpg]]
 
-![シミュレーション注意点3.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点3.jpg)
+[[LTSpiceのモデル名について_EXT/シミュレーション注意点3.jpg]]
 
-![シミュレーション注意点4.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点4.jpg)
+[[LTSpiceのモデル名について_EXT/シミュレーション注意点4.jpg]]
 
-![シミュレーション注意点5.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点5.jpg)
+[[LTSpiceのモデル名について_EXT/シミュレーション注意点5.jpg]]
 
-![シミュレーション注意点6.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点6.jpg)
+[[LTSpiceのモデル名について_EXT/シミュレーション注意点6.jpg]]
 
-![file](image/file.png)[Inverter.asc](LTSpiceのモデル名について_EXT/Inverter.asc)
+[Inverter.asc](LTSpiceのモデル名について_EXT/Inverter.asc)
 
-![file](image/file.png)[シミュレーション注意点.pdf](LTSpiceのモデル名について_EXT/シミュレーション注意点.pdf)
+[シミュレーション注意点.pdf](LTSpiceのモデル名について_EXT/シミュレーション注意点.pdf)
 
 * * *
 
 添付ファイル:
-![file](image/file.png)[Inverter.asc](LTSpiceのモデル名について_EXT/Inverter.asc) 54件
-[[詳細](LTSpiceのモデル名について_EXT/Inverter.asc)] ![file](image/file.png)[シミュレーション注意点6
-.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点6.jpg) 47件
-[[詳細](LTSpiceのモデル名について_EXT/シミュレーション注意点6.jpg)] ![file](image/file.png)[シミュレーション
-注意点5.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点5.jpg) 40件
-[[詳細](LTSpiceのモデル名について_EXT/シミュレーション注意点5.jpg)] ![file](image/file.png)[シミュレーション
-注意点4.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点4.jpg) 40件
-[[詳細](LTSpiceのモデル名について_EXT/シミュレーション注意点4.jpg)] ![file](image/file.png)[シミュレーション
-注意点3.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点3.jpg) 47件
-[[詳細](LTSpiceのモデル名について_EXT/シミュレーション注意点3.jpg)] ![file](image/file.png)[シミュレーション
-注意点2.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点2.jpg) 44件
-[[詳細](LTSpiceのモデル名について_EXT/シミュレーション注意点2.jpg)] ![file](image/file.png)[シミュレーション
-注意点1.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点1.jpg) 79件
-[[詳細](LTSpiceのモデル名について_EXT/シミュレーション注意点1.jpg)]
-![file](image/file.png)[シミュレーション注意点.pdf](LTSpiceのモデル名について_EXT/シミュレーション注意点.pdf)
-116件 [[詳細](LTSpiceのモデル名について_EXT/シミュレーション注意点.pdf)]
+[Inverter.asc](LTSpiceのモデル名について_EXT/Inverter.asc)
+[シミュレーション注意点6.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点6.jpg)
+[シミュレーション注意点5.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点5.jpg)
+[シミュレーション注意点4.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点4.jpg)
+[シミュレーション注意点3.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点3.jpg)
+[シミュレーション注意点2.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点2.jpg)
+[シミュレーション注意点1.jpg](LTSpiceのモデル名について_EXT/シミュレーション注意点1.jpg)
+[シミュレーション注意点.pdf](LTSpiceのモデル名について_EXT/シミュレーション注意点.pdf)
 
 * * *
 

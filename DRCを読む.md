@@ -9,7 +9,7 @@ WGexの「DRC」ボタンを押すと、カレントディレクトリ（最後�
 
 PACTとNACTを含むDRCぎりぎりのデザイン例を示します。
 
-![drc_sample2.png](./DRCを読む_EXT/drc_sample2.png)
+[[./DRCを読む_EXT/drc_sample2.png]]
 
 一番内側にある、NSLあるいはPSLと重なっているACTがNACTあるいはPACTになります。ACTは幅と間隔が4ミクロン以上である必要があります。スクリプ
 ト中では、以下のようなルールです。
@@ -75,10 +75,9 @@ NACTとPACTは、チャネルストップ（CST）で囲まれている必要が
 
 * * *
 
-添付ファイル: ![file](./image/file.png)[drc_sample2.png](./DRCを読む_EXT/drc_sample2.png)
-93件 [[詳細](./DRCを読む_EXT/drc_sample2.png)]
-![file](./image/file.png)[drc_sample1.png](./DRCを読む_EXT/drc_sample1.png) 50件
+添付ファイル: 
 [[詳細](./DRCを読む_EXT/drc_sample1.png)]
+[[詳細](./DRCを読む_EXT/drc_sample2.png)]
 
 * * *
 

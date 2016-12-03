@@ -21,14 +21,14 @@ Typical以外のMOSモデルを使用したい場合は、MLで配布されて�
 このライブラリで使用できるMOSモデルの組み合わせは、ff、tt、ss、sf、fsの5つです。これらのしきい値電圧をグラフにすると、四角形が描けることから、
 コーナーモデルと呼ばれることもあります。(図1参照)。これ以外の組み合わせを使いたい場合は、自分でライブラリを編集する必要があります。
 
-![corner-model.png](MOSモデル_EXT/corner-model.png)
+[[MOSモデル_EXT/corner-model.png]]
 
 図1. コーナーモデル
 
 * * *
 
-添付ファイル: ![file](image/file.png)[corner-model.png](MOSモデル_EXT/corner-model.png)
-123件 [[詳細](MOSモデル_EXT/corner-model.png)]
+添付ファイル: 
+[corner-model.png](MOSモデル_EXT/corner-model.png)
 
 * * *
 

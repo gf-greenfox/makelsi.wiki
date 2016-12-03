@@ -72,13 +72,13 @@ LSIの設計は、最終的には「マスクデータ」と呼ばれる図形�
 
 まず「右クリック」で、レイヤ選択や操作選択のメニューを開きます。
 
-![wgex1.png](WGexの使い方_EXT/wgex1.png)
+[[WGexの使い方_EXT/wgex1.png]]
 
 下半分が、描画する図形のレイヤ(色)、右上が描画する図形の種類です。 とりあえず、レイヤは左上の「L00」を選び、「四角形」を押してください。
 
 1回目のクリック点と2回目のクリック点を対角線とする長方形が描画されます。
 
-![wgex2.png](WGexの使い方_EXT/wgex2.png)
+[[WGexの使い方_EXT/wgex2.png]]
 
 描画のグリッドがありますが、グリッドの間隔は、実際のLSIチップ上の寸法で
 **2μm**となります(この数字は覚えておいてください。「2um」とも表記します)。 ちなみに描画の座標の単位は1um（グリッド間隔の半分）です。
@@ -88,11 +88,11 @@ LSIの設計は、最終的には「マスクデータ」と呼ばれる図形�
 ドラッグ操作をすると、ドラッグした範囲を矩形とする白く反転した領域があらわれます。この白い矩形が、移動／コピーしたい対象の図形に掛かるようにします（移動／コ
 ピーでは、図形のある頂点に掛かっていればその図形全体が選択されます）。
 
-![wgex4.png](WGexの使い方_EXT/wgex4.png)
+[[WGexの使い方_EXT/wgex4.png]]
 
 続いて、上のツールバーの中央にあるボタンで、行う操作を選びます。
 
-![wgex3.png](WGexの使い方_EXT/wgex3.png)
+[[WGexの使い方_EXT/wgex3.png]]
 
 左から順に、変形、移動、コピー、です。ここでは移動かコピーを選びます（このボタンが押されたままになっている間は、連続した編集中に毎回押す必要はありません）。
 
@@ -123,11 +123,11 @@ LSIの設計は、最終的には「マスクデータ」と呼ばれる図形�
 まずNWLとPSLとNSLとACTの4つのレイヤを使って、次のような図形を描いてみてください。寸法はとりあえずは適当でOKです（図中には説明がないですが、次
 の節にあるCSTも描かれています）。
 
-![actn.jpg](WGexの使い方_EXT/actn.jpg)
+[[WGexの使い方_EXT/actn.jpg]]
 
 この図形は、LSIチップ上では、次の断面図のような構造になります。
 
-![cs-actn.png](WGexの使い方_EXT/cs-actn.png)
+[[WGexの使い方_EXT/cs-actn.png]]
 
 基本的には半導体なので、P型とN型の領域がありますが、この例では、N-Well(ウエル)と呼ばれるN型の「お風呂」(不純物濃度が薄い)の中に、実際のP型(P
 ACT)とN型(NACT)の領域がつくられます。
@@ -141,9 +141,9 @@ ACT)とN型(NACT)の領域がつくられます。
 
 次の例は、一番外側のお風呂がP型のP-Wellの例です。
 
-![actp.jpg](WGexの使い方_EXT/actp.jpg)
+[[WGexの使い方_EXT/actp.jpg]]
 
-![cs-actp.png](WGexの使い方_EXT/cs-actp.png)
+[[WGexの使い方_EXT/cs-actp.png]]
 
 この場合は、NACTとP-WellがPN接合を形成し、PACTとP-Wellは電気的に接触していることにんります。
 
@@ -153,7 +153,7 @@ ACT)とN型(NACT)の領域がつくられます。
 
 続いて、次のような図を描いてみてください。 ちょっと複雑ですが、これがMOSトランジスタの基本構造です。 (NチャネルMOSトランジスタ：nMOSFET)
 
-![nmos.jpg](WGexの使い方_EXT/nmos.jpg)
+[[WGexの使い方_EXT/nmos.jpg]]
 
 ここでは、先ほど出てこなかった、次のようなレイヤが使われています。
 
@@ -178,19 +178,19 @@ ML1は、第1層メタル配線で、いろいろな端子をつなぐ配線と�
 
 この例では、S(ソース)領域とB(ボディ)は、ML1を通して接続されています。
 
-![cs-nmos.png](WGexの使い方_EXT/cs-nmos.png)
+[[WGexの使い方_EXT/cs-nmos.png]]
 
 これのN/Pをすべて逆にしたものが、PチャネルMOSFET=pMOSFETです。
 
-![pmos.jpg](WGexの使い方_EXT/pmos.jpg)
+[[WGexの使い方_EXT/pmos.jpg]]
 
-![cs-pmos.png](WGexの使い方_EXT/cs-pmos.png)
+[[WGexの使い方_EXT/cs-pmos.png]]
 
 また金属配線は、ML1の上にもう1層、ML2があり、ML1とは交差することができます。 この両者は、VIAで縦方向に接続することができます。
 
-![m1m2.jpg](WGexの使い方_EXT/m1m2.jpg)
+[[WGexの使い方_EXT/m1m2.jpg]]
 
-![cs-m1m2.png](WGexの使い方_EXT/cs-m1m2.png)
+[[WGexの使い方_EXT/cs-m1m2.png]]
 
 ↑
 
@@ -208,19 +208,19 @@ ML1は、第1層メタル配線で、いろいろな端子をつなぐ配線と�
 
 例として、ファイル一式の中にある「nmos.gex」を開いてみてください。 （この例では、意図的にDRC違反を入れてあります）
 
-![drc1.png](WGexの使い方_EXT/drc1.png)
+[[WGexの使い方_EXT/drc1.png]]
 
 上のツールバーから、DRCを押します。
 
-![toolbar-drc.png](WGexの使い方_EXT/toolbar-drc.png)
+[[WGexの使い方_EXT/toolbar-drc.png]]
 
 DRC設定ダイアログが現れますので、 確認用に「出力の表示」にチェックを入れてOKを押します。
 
-![drc2.png](WGexの使い方_EXT/drc2.png)
+[[WGexの使い方_EXT/drc2.png]]
 
 DRCが実行され、次のようなDRCエラーの内容が表示されます。
 
-![drc3.png](WGexの使い方_EXT/drc3.png)
+[[WGexの使い方_EXT/drc3.png]]
 
 ちょっと見にくいですが、この中に2つのエラーがあることがわかります。
 
@@ -233,19 +233,19 @@ DRCが実行され、次のようなDRCエラーの内容が表示されます�
 セル名に「nmos.drc」、右下の基準座標を(0,0)に設定してOKボタンを押します。
 (このエラー箇所図形ファイルは、元のファイル名＋拡張子drc、となります)
 
-![drc4.png](WGexの使い方_EXT/drc4.png)
+[[WGexの使い方_EXT/drc4.png]]
 
 すると、DRCエラーの箇所を示す図形が表示されます。
 
-![drc5.png](WGexの使い方_EXT/drc5.png)
+[[WGexの使い方_EXT/drc5.png]]
 
 このエラーの2か所を、ML1の変形やML1の描画で修正します。
 
-![drc6.png](WGexの使い方_EXT/drc6.png)
+[[WGexの使い方_EXT/drc6.png]]
 
 再度DRCをかけて、エラーがなくなって、次のようなダイアログが表示されたら、 めでたくDRCパスです。
 
-![drc7.png](WGexの使い方_EXT/drc7.png)
+[[WGexの使い方_EXT/drc7.png]]
 
 ↑
 
@@ -253,7 +253,7 @@ DRCが実行され、次のようなDRCエラーの内容が表示されます�
 
 この調子で、nMOSとpMOSを1個ずつつかう、もっとも基本的なCMOS回路である インバータ(NOTゲート)をつくってみましょう。
 
-![inv.jpg](WGexの使い方_EXT/inv.jpg)
+[[WGexの使い方_EXT/inv.jpg]]
 
 電源のVDD/GNDと、入力IN、出力OUTのところに、 それぞれの端子と同じレイヤで文字を書いておくとわかりやすいです。
 (文字の左下の点が、各レイヤ領域の中に来るようにすること)
@@ -273,7 +273,7 @@ DRCが実行され、次のようなDRCエラーの内容が表示されます�
 
 ツールバーのこのボタンを押します。
 
-![toolbar-cex.png](WGexの使い方_EXT/toolbar-cex.png)
+[[WGexの使い方_EXT/toolbar-cex.png]]
 
 現れるダイアログでOKを押すと、inv.cexというファイルができます。 これは回路シミュレーション用の回路情報(spiceネットリスト)です。
 
@@ -284,7 +284,7 @@ DRCが実行され、次のようなDRCエラーの内容が表示されます�
 
 続いて、こちらのファイルをダウンロードします。
 
-![file](image/file.png)[test.sp](WGexの使い方_EXT/test.sp)
+[test.sp](WGexの使い方_EXT/test.sp)
 
 これをLTspiceで開き、その中の 「* copy from *.cex here (except .end)」の下に、
 さきほどのinv.cexの内容のうち、最後の「.end」以外をコピ＆ペーストします。
@@ -304,7 +304,7 @@ DRCが実行され、次のようなDRCエラーの内容が表示されます�
     *$ VDD	2
     *$ IN	3
 
-![sim1.png](WGexの使い方_EXT/sim1.png)
+[[WGexの使い方_EXT/sim1.png]]
 
 このままでは、回路の電源や入力信号がありませんので、 電圧源として追記しておきます。(この例ではもう書かれていますね) それぞれの意味は、以下の通りです。
 
@@ -318,17 +318,17 @@ DRCが実行され、次のようなDRCエラーの内容が表示されます�
 
 上のツールバーから、走っているアイコン(Simulation)を押します。
 
-![sim2.png](WGexの使い方_EXT/sim2.png)
+[[WGexの使い方_EXT/sim2.png]]
 
 続いて、グラフを表示する電圧を指定します。 この例では、入力(ノード3-1間)と出力(ノード0-1間)を表示させれば、
 インバータとして動作しているか確認できますので、これを表示させましょう。 ノード間の電圧は「2つのノードの電位の差」として表現されますので、
 例えばノード3-1間は「v(3)-v(1)」と書きます。
 
-![sim3.png](WGexの使い方_EXT/sim3.png)
+[[WGexの使い方_EXT/sim3.png]]
 
 このようなグラフが表示されるはずです。 たしかにインバータとして動作していることがわかります。
 
-![sim4.png](WGexの使い方_EXT/sim4.png)
+[[WGexの使い方_EXT/sim4.png]]
 
 なおそのほかのシミュレーションもできます。
 
@@ -376,60 +376,36 @@ DRCが実行され、次のようなDRCエラーの内容が表示されます�
 
 * * *
 
-添付ファイル: ![file](image/file.png)[wgex4.png](WGexの使い方_EXT/wgex4.png) 169件
-[[詳細](WGexの使い方_EXT/wgex4.png)]
-![file](image/file.png)[wgex3.png](WGexの使い方_EXT/wgex3.png) 169件
-[[詳細](WGexの使い方_EXT/wgex3.png)]
-![file](image/file.png)[wgex2.png](WGexの使い方_EXT/wgex2.png) 198件
-[[詳細](WGexの使い方_EXT/wgex2.png)]
-![file](image/file.png)[wgex1.png](WGexの使い方_EXT/wgex1.png) 207件
-[[詳細](WGexの使い方_EXT/wgex1.png)] ![file](image/file.png)[toolbar-
-drc.png](WGexの使い方_EXT/toolbar-drc.png) 186件 [[詳細](WGexの使い方_EXT/toolbar-
-drc.png)] ![file](image/file.png)[toolbar-cex.png](WGexの使い方_EXT/toolbar-
-cex.png) 179件 [[詳細](WGexの使い方_EXT/toolbar-cex.png)]
-![file](image/file.png)[sim4.png](WGexの使い方_EXT/sim4.png) 240件
-[[詳細](WGexの使い方_EXT/sim4.png)]
-![file](image/file.png)[sim3.png](WGexの使い方_EXT/sim3.png) 222件
-[[詳細](WGexの使い方_EXT/sim3.png)]
-![file](image/file.png)[sim2.png](WGexの使い方_EXT/sim2.png) 216件
-[[詳細](WGexの使い方_EXT/sim2.png)]
-![file](image/file.png)[sim1.png](WGexの使い方_EXT/sim1.png) 245件
-[[詳細](WGexの使い方_EXT/sim1.png)]
-![file](image/file.png)[test.sp](WGexの使い方_EXT/test.sp) 173件
-[[詳細](WGexの使い方_EXT/test.sp)]
-![file](image/file.png)[drc7.png](WGexの使い方_EXT/drc7.png) 169件
-[[詳細](WGexの使い方_EXT/drc7.png)]
-![file](image/file.png)[drc6.png](WGexの使い方_EXT/drc6.png) 196件
-[[詳細](WGexの使い方_EXT/drc6.png)]
-![file](image/file.png)[drc5.png](WGexの使い方_EXT/drc5.png) 198件
-[[詳細](WGexの使い方_EXT/drc5.png)]
-![file](image/file.png)[drc4.png](WGexの使い方_EXT/drc4.png) 205件
-[[詳細](WGexの使い方_EXT/drc4.png)]
-![file](image/file.png)[drc3.png](WGexの使い方_EXT/drc3.png) 192件
-[[詳細](WGexの使い方_EXT/drc3.png)]
-![file](image/file.png)[drc2.png](WGexの使い方_EXT/drc2.png) 193件
-[[詳細](WGexの使い方_EXT/drc2.png)]
-![file](image/file.png)[drc1.png](WGexの使い方_EXT/drc1.png) 190件
-[[詳細](WGexの使い方_EXT/drc1.png)] ![file](image/file.png)[cs-
-pmos.png](WGexの使い方_EXT/cs-pmos.png) 207件 [[詳細](WGexの使い方_EXT/cs-pmos.png)]
-![file](image/file.png)[cs-nmos.png](WGexの使い方_EXT/cs-nmos.png) 245件
-[[詳細](WGexの使い方_EXT/cs-nmos.png)] ![file](image/file.png)[cs-
-m1m2.png](WGexの使い方_EXT/cs-m1m2.png) 178件 [[詳細](WGexの使い方_EXT/cs-m1m2.png)]
-![file](image/file.png)[cs-actp.png](WGexの使い方_EXT/cs-actp.png) 194件
-[[詳細](WGexの使い方_EXT/cs-actp.png)] ![file](image/file.png)[cs-
-actn.png](WGexの使い方_EXT/cs-actn.png) 204件 [[詳細](WGexの使い方_EXT/cs-actn.png)]
-![file](image/file.png)[inv.jpg](WGexの使い方_EXT/inv.jpg) 245件
-[[詳細](WGexの使い方_EXT/inv.jpg)]
-![file](image/file.png)[m1m2.jpg](WGexの使い方_EXT/m1m2.jpg) 182件
-[[詳細](WGexの使い方_EXT/m1m2.jpg)]
-![file](image/file.png)[pmos.jpg](WGexの使い方_EXT/pmos.jpg) 239件
-[[詳細](WGexの使い方_EXT/pmos.jpg)]
-![file](image/file.png)[nmos.jpg](WGexの使い方_EXT/nmos.jpg) 348件
-[[詳細](WGexの使い方_EXT/nmos.jpg)]
-![file](image/file.png)[actp.jpg](WGexの使い方_EXT/actp.jpg) 217件
-[[詳細](WGexの使い方_EXT/actp.jpg)]
-![file](image/file.png)[actn.jpg](WGexの使い方_EXT/actn.jpg) 253件
-[[詳細](WGexの使い方_EXT/actn.jpg)]
+添付ファイル: 
+[wgex4.png](WGexの使い方_EXT/wgex4.png)
+[wgex3.png](WGexの使い方_EXT/wgex3.png)
+[wgex2.png](WGexの使い方_EXT/wgex2.png)
+[wgex1.png](WGexの使い方_EXT/wgex1.png)
+[toolbar-drc.png](WGexの使い方_EXT/toolbar-drc.png)
+[toolbar-cex.png](WGexの使い方_EXT/toolbar-cex.png)
+[sim4.png](WGexの使い方_EXT/sim4.png)
+[sim3.png](WGexの使い方_EXT/sim3.png)
+[sim2.png](WGexの使い方_EXT/sim2.png)
+[sim1.png](WGexの使い方_EXT/sim1.png)
+[test.sp](WGexの使い方_EXT/test.sp)
+[drc7.png](WGexの使い方_EXT/drc7.png)
+[drc6.png](WGexの使い方_EXT/drc6.png)
+[drc5.png](WGexの使い方_EXT/drc5.png)
+[drc4.png](WGexの使い方_EXT/drc4.png)
+[drc3.png](WGexの使い方_EXT/drc3.png)
+[drc2.png](WGexの使い方_EXT/drc2.png)
+[drc1.png](WGexの使い方_EXT/drc1.png)
+[cs-pmos.png](WGexの使い方_EXT/cs-pmos.png)
+[cs-nmos.png](WGexの使い方_EXT/cs-nmos.png)
+[cs-m1m2.png](WGexの使い方_EXT/cs-m1m2.png)
+[cs-actp.png](WGexの使い方_EXT/cs-actp.png)
+[cs-actn.png](WGexの使い方_EXT/cs-actn.png)
+[inv.jpg](WGexの使い方_EXT/inv.jpg)
+[m1m2.jpg](WGexの使い方_EXT/m1m2.jpg)
+[pmos.jpg](WGexの使い方_EXT/pmos.jpg)
+[nmos.jpg](WGexの使い方_EXT/nmos.jpg)
+[actp.jpg](WGexの使い方_EXT/actp.jpg)
+[actn.jpg](WGexの使い方_EXT/actn.jpg)
 
 * * *
 

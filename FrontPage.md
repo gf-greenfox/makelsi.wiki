@@ -5,11 +5,9 @@ introduction](http://www.slideshare.net/junichiakita9/intorudction-to-makelsi)
 
   * (2016/1/4) 2015年末のコミックマーケットC89で、紹介リーフレットを頒布しました。A4両面(等倍)印刷して3つ折りするとぴったりです。(リーフレット中にリンクのあるこのプロジェクトの背景についてまとめた文書もあります)
 
-![file](image/file.png)[15MkLSI-leaflet.pdf](FrontPage_EXT/15MkLSI-
-leaflet.pdf)
+[15MkLSI-leaflet.pdf](FrontPage_EXT/15MkLSI-leaflet.pdf)
 
-![file](image/file.png)[15MkLSI-C89main.pdf](FrontPage_EXT/15MkLSI-
-C89main.pdf)
+[15MkLSI-C89main.pdf](FrontPage_EXT/15MkLSI-C89main.pdf)
 
   * (2015/11/1) 設計環境・ツールなどの[ウイッシュリスト](ウイッシュリスト)をつくってみました。現状の整理（何が足りないか）と、「それなら作れそう」「こんなのがある」という情報をお待ちしています！
   * (2015/8/22) MLやCAD配布の参加登録のフォームをつくりました。ご興味ある方はぜひ！→[MakeLSI参加登録フォーム](https://docs.google.com/forms/d/1_BZoTDzbXe1T_NaEAOn0DyMf_u26ndhROHwLwDpwLnU/viewform)
@@ -47,10 +45,9 @@ FacebookPage[?](MISSING/OTHERS.md#FacebookPage)を作ってみました。ご興
 
 * * *
 
-添付ファイル: ![file](image/file.png)[15MkLSI-C89main.pdf](FrontPage_EXT/15MkLSI-
-C89main.pdf) 843件 [[詳細](FrontPage_EXT/15MkLSI-C89main.pdf)]
-![file](image/file.png)[15MkLSI-leaflet.pdf](FrontPage_EXT/15MkLSI-
-leaflet.pdf) 181件 [[詳細](FrontPage_EXT/15MkLSI-leaflet.pdf)]
+添付ファイル: 
+[15MkLSI-C89main.pdf](FrontPage_EXT/15MkLSI-C89main.pdf)
+[15MkLSI-leaflet.pdf](FrontPage_EXT/15MkLSI-leaflet.pdf)
 
 * * *
 
